@@ -92,7 +92,7 @@ def main() -> None:
         if name not in pages:
             problems.append("缺少页面 %s" % name)
 
-    sources = sorted(RESOURCE_DOCS.rglob("*.md"))
+    sources = sorted(RESOURCE_DOCS.rglob("*.md"), key=lambda p: p.as_posix())
     generated = [name for name in pages if name.startswith("zyscj-doc-")]
     if len(sources) != len(generated):
         problems.append("资源页数量不匹配：源文件 %d 个，站点 %d 个" % (len(sources), len(generated)))

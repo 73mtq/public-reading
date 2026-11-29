@@ -205,7 +205,7 @@ HREF_MAP.update({"../" + name: page for name, page in GUIDE_TO_PAGE.items()})
 
 RESOURCE_DIR = ROOT / "resource-grocery" / "zyscj"
 RESOURCE_DOC_ROOT = RESOURCE_DIR / "docs"
-RESOURCE_DOCS = sorted(RESOURCE_DOC_ROOT.rglob("*.md"))
+RESOURCE_DOCS = sorted(RESOURCE_DOC_ROOT.rglob("*.md"), key=lambda p: p.as_posix())
 
 
 def sanitize_body(body: str) -> str:

@@ -44,8 +44,10 @@ jobs:
           python scripts/check_site.py
       - name: 确认生成物与源文件一致
         run: |
-          if [ -n "$(git status --porcelain docs)" ]; then
-            git status --porcelain docs
-            echo "docs/ 与构建结果不一致，请重跑 scripts/build_site.py 并提交生成物"
+          status="$(git status --porcelain docs)"
+          if [ -n "$status" ]; then
+            printf '%s\n' "$status"
+            echo "::error::docs 与构建结果不一致: $(printf '%s' "$status" | tr '\n' '|')"
+            git diff --numstat docs | head -20 | awk '{print "::error::numstat "$0}'
             exit 1
           fi
