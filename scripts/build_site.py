@@ -4,6 +4,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import re
@@ -17,6 +18,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 ASSETS = DOCS / "assets"
 LINKS_FILE = ROOT / "links.json"
+MANIFEST = DOCS / "build-manifest.json"
 
 REPO_URL = "https://github.com/73mtq/public-reading"
 SITE_URL = "https://73mtq.github.io/public-reading/"
@@ -1250,10 +1252,7 @@ def inject_inline_links(body: str, people: list) -> str:
         num, name = m.group(1), m.group(2).strip()
         person = by_name.get(name)
         if person is None:
-            i = int(num) - 1
-            person = people[i] if 0 <= i < len(people) else None
-        if person is None:
-            return m.group(0)
+            raise RuntimeError("%s 章「%s」在 links.json 中没有记录" % (num, name))
         chips = []
         if person.get("homepage"):
             chips.append(chip_html(person["homepage"], "home"))
@@ -1425,12 +1424,24 @@ def unique_share_people(links: dict) -> int:
     return len(names)
 
 
+def source_digest(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
 def main() -> None:
     DOCS.mkdir(exist_ok=True)
     ASSETS.mkdir(exist_ok=True)
     (DOCS / ".nojekyll").write_text("", encoding="utf-8", newline="\n")
     (ASSETS / "style.css").write_text(CSS, encoding="utf-8", newline="\n")
     (ASSETS / "app.js").write_text(JS, encoding="utf-8", newline="\n")
+    manifest = {}
+
+    def record(out: Path, source: Path) -> None:
+        manifest[out.name] = {
+            "source": source.relative_to(ROOT).as_posix(),
+            "sha256": source_digest(source),
+        }
+
     nav_links = "\n".join(
         [
             '    <a href="./index.html#tab-thursday">活动精读</a>',
@@ -1486,6 +1497,7 @@ def main() -> None:
         )
         out = DOCS / ("issue-%s.html" % issue["key"])
         out.write_text(page, encoding="utf-8", newline="\n")
+        record(out, ROOT / issue["src"])
         print("wrote %-28s %7d bytes  (%d headings)" % (out.name, out.stat().st_size, len(heads)))
 
     guides_converted = {}
@@ -1515,6 +1527,7 @@ def main() -> None:
         )
         out = DOCS / ("guide-%s.html" % guide["key"])
         out.write_text(page, encoding="utf-8", newline="\n")
+        record(out, ROOT / guide["src"])
         print("wrote %-28s %7d bytes  (%d headings)" % (out.name, out.stat().st_size, len(heads)))
 
     for idx, template in enumerate(TEMPLATES):
@@ -1537,6 +1550,7 @@ def main() -> None:
         )
         out = DOCS / ("template-%s.html" % template["key"])
         out.write_text(page, encoding="utf-8", newline="\n")
+        record(out, ROOT / template["src"])
         print("wrote %-28s %7d bytes  (%d headings)" % (out.name, out.stat().st_size, len(heads)))
 
     resource_pages = [
@@ -1586,6 +1600,7 @@ def main() -> None:
         )
         out = DOCS / ("%s.html" % key)
         out.write_text(page, encoding="utf-8", newline="\n")
+        record(out, src)
         print("wrote %-28s %7d bytes  (%d headings)" % (out.name, out.stat().st_size, len(heads)))
 
     for path, slug in RESOURCE_SLUGS.items():
@@ -1614,6 +1629,7 @@ def main() -> None:
         )
         out = DOCS / ("%s.html" % slug)
         out.write_text(page, encoding="utf-8", newline="\n")
+        record(out, path)
     print("wrote zyscj-doc-*.html           %d resource pages" % len(RESOURCE_SLUGS))
 
     body, heads = convert(RESOURCE_DIR / "INDEX.md", linkify=False, text=resource_all_markdown())
@@ -1858,6 +1874,12 @@ def main() -> None:
         len(GUIDES),
         total_cards,
     ))
+    MANIFEST.write_text(
+        json.dumps({"pages": dict(sorted(manifest.items()))}, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+        newline="\n",
+    )
+    print("wrote %-28s %7d pages tracked" % (MANIFEST.name, len(manifest)))
     print("\nPreview locally:  open docs/index.html")
     print("After push:       " + SITE_URL)
 

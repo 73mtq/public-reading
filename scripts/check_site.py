@@ -1,6 +1,8 @@
 # 校验 docs/ 下的生成结果：站内链接、锚点、占位符、页面可达性与 Markdown 源文件的相对链接。
 # 用法：python scripts/check_site.py
 
+import hashlib
+import json
 import re
 import sys
 from collections import deque
@@ -8,6 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
+MANIFEST = DOCS / "build-manifest.json"
 RESOURCE_DOCS = ROOT / "resource-grocery" / "zyscj" / "docs"
 
 HREF = re.compile(r'href="([^"]+)"')
@@ -33,6 +36,31 @@ EXPECTED = [
 ]
 
 EXTERNAL = ("http://", "https://", "mailto:")
+
+
+def source_digest(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def check_manifest(problems: list) -> int:
+    if not MANIFEST.exists():
+        problems.append("缺少 docs/build-manifest.json，请运行 python scripts/build_site.py")
+        return 0
+    entries = json.loads(MANIFEST.read_text(encoding="utf-8")).get("pages") or {}
+    for name, entry in sorted(entries.items()):
+        out = DOCS / name
+        if not out.exists():
+            problems.append("构建清单记录的页面不存在 %s" % name)
+            continue
+        source = ROOT / entry["source"]
+        if not source.exists():
+            problems.append("%s 的源文件不存在 %s" % (name, entry["source"]))
+            continue
+        if source_digest(source) != entry["sha256"]:
+            problems.append(
+                "%s 的源文件已修改，请重跑 python scripts/build_site.py（%s）" % (name, entry["source"])
+            )
+    return len(entries)
 
 
 def local_target(href: str, current: str) -> str:
@@ -98,7 +126,11 @@ def main() -> None:
             if not (source.parent / link[2:]).resolve().exists():
                 problems.append("%s 的相对链接失效 %s" % (source.relative_to(ROOT), link))
 
-    print("页面 %d 个，首页可达 %d 个，资源页 %d 个" % (len(pages), len(seen & set(pages)), len(generated)))
+    tracked = check_manifest(problems)
+    print(
+        "页面 %d 个，首页可达 %d 个，资源页 %d 个，源文件清单 %d 个"
+        % (len(pages), len(seen & set(pages)), len(generated), tracked)
+    )
     if problems:
         print("")
         print("问题 %d 处：" % len(problems))

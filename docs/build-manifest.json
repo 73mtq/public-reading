@@ -1,0 +1,452 @@
+{
+  "pages": {
+    "guide-ai-boundaries.html": {
+      "source": "handbook/AI-使用边界.md",
+      "sha256": "18c9a18d115c2807ba6650af135bfcf9c20eecacd73cf489a03f34f221c8bff5"
+    },
+    "guide-free-resources.html": {
+      "source": "handbook/免费资源清单.md",
+      "sha256": "4671243ac34826b4d1cd8c188235f98f06bef1246e4b57498e26192556ed23cd"
+    },
+    "guide-paper-reading.html": {
+      "source": "handbook/论文精读方法.md",
+      "sha256": "8eb49b8e0277d9ad899923b53f06034908f130041a027006ead0efd48fbaa1f4"
+    },
+    "guide-projects.html": {
+      "source": "handbook/实战项目路线.md",
+      "sha256": "2cf727b0b45f6368a6de7c1eb5cf9123f5b1b49719b898e285d320be9bf383b4"
+    },
+    "guide-starter.html": {
+      "source": "handbook/起步路线.md",
+      "sha256": "fb9cceb71dba013fb8b0bbe089f2d71bd011c0342bee24b7ca600e69b91ef3c4"
+    },
+    "issue-001.html": {
+      "source": "tab-thursday/第一期-18位分享者内容精读.md",
+      "sha256": "2c027dc7b28c4164d6ed926934b148a8a14f2acc472c0dcfb4c2f61ba9d465c8"
+    },
+    "issue-002.html": {
+      "source": "tab-thursday/第二期-21位分享者内容精读.md",
+      "sha256": "f0dae229cfdbe8a0cd3a2f8d8884732f083dfd7fd3e07d6faf1d27be9aab2903"
+    },
+    "issue-003.html": {
+      "source": "tab-thursday/第三期-22位分享者内容精读.md",
+      "sha256": "dd84fa0a39ca89e7d396d9b771a20360b0dc7e61a3ce6257c95910cedcb73f3e"
+    },
+    "issue-004.html": {
+      "source": "tab-thursday/第四期-21位分享者内容精读.md",
+      "sha256": "308d7e0b072a4d15009538fb953b9981f5a0e6f92395de4130632f054438208d"
+    },
+    "issue-005.html": {
+      "source": "tab-thursday/第五期-19位分享者内容精读.md",
+      "sha256": "ab8f46d9b51c5e966e9faa1eb5f5529977ee5f56aea854d8c322ecf0e37ca9d5"
+    },
+    "template-disclosure.html": {
+      "source": "handbook/templates/AI使用披露清单模板.md",
+      "sha256": "b6ff2b4dac4c73b99cd4a6d10cf05d4e75f12e9b18cbd49be3ef95119d8c045b"
+    },
+    "template-notes.html": {
+      "source": "handbook/templates/论文精读笔记模板.md",
+      "sha256": "ac4a96aba5aef6fc275b976bf332b8ccb680c45f080b231c859860c509a0f285"
+    },
+    "zyscj-doc-index.html": {
+      "source": "resource-grocery/zyscj/docs/index.md",
+      "sha256": "bc7b4fc264376abdd4db8cf40e6f96d7260803f1b9cca77b9f15980e7632c1a0"
+    },
+    "zyscj-doc-zy-AI-AI导航.html": {
+      "source": "resource-grocery/zyscj/docs/zy/AI/AI导航.md",
+      "sha256": "c1eb150e8410149467bc853da22dce6ab6dffb43000e5f6e57ac617ee48b937e"
+    },
+    "zyscj-doc-zy-AI-index.html": {
+      "source": "resource-grocery/zyscj/docs/zy/AI/index.md",
+      "sha256": "b0fe3f80fa01926951e45fb9415ce1bb567727c600843a86849a9b437ed9fa3b"
+    },
+    "zyscj-doc-zy-AI-zypuu.html": {
+      "source": "resource-grocery/zyscj/docs/zy/AI/zypuu.md",
+      "sha256": "14920a9f8b3f9b9f30abcede8b631e5836478fc7f8fd84d4a7ff4d196789a1eb"
+    },
+    "zyscj-doc-zy-about.html": {
+      "source": "resource-grocery/zyscj/docs/zy/about.md",
+      "sha256": "b564e98598dbd120d9897309e14325b7d27cce668baa23bfd2664f8425377985"
+    },
+    "zyscj-doc-zy-book-ancient.html": {
+      "source": "resource-grocery/zyscj/docs/zy/book/ancient.md",
+      "sha256": "a571531a7934dedbbbdc9fca9588ac814b40e5a2dbfb086dea29318297cd394c"
+    },
+    "zyscj-doc-zy-book-comic.html": {
+      "source": "resource-grocery/zyscj/docs/zy/book/comic.md",
+      "sha256": "e6dd89441611ca1e262cac013125605ea8fcad36fed273faddebff6fc766ff81"
+    },
+    "zyscj-doc-zy-book-ebook.html": {
+      "source": "resource-grocery/zyscj/docs/zy/book/ebook.md",
+      "sha256": "699d918f00243559ec9618e7b9bf647e2dda50972f6976f30a055c8757fd8453"
+    },
+    "zyscj-doc-zy-book-ebooksoft.html": {
+      "source": "resource-grocery/zyscj/docs/zy/book/ebooksoft.md",
+      "sha256": "88a9f4c7871e89487b34154c673617a459bcda96cf9af5be9e438dd5966de421"
+    },
+    "zyscj-doc-zy-book-enbook.html": {
+      "source": "resource-grocery/zyscj/docs/zy/book/enbook.md",
+      "sha256": "73d0d790075dc3ce6229ed63699e7eb7bf5fd59b07c479d9f33ac3d71365e97c"
+    },
+    "zyscj-doc-zy-book-fiction.html": {
+      "source": "resource-grocery/zyscj/docs/zy/book/fiction.md",
+      "sha256": "c894d3538140700905a5f62ae494884723908a258a4b1dc00f83fb5ee82cecad"
+    },
+    "zyscj-doc-zy-book-index.html": {
+      "source": "resource-grocery/zyscj/docs/zy/book/index.md",
+      "sha256": "4246d4049a9b582a67c47ca53fa41f0bc1ae2217a94611f72465648f4a059121"
+    },
+    "zyscj-doc-zy-book-pixiv.html": {
+      "source": "resource-grocery/zyscj/docs/zy/book/pixiv.md",
+      "sha256": "69c5e72073b83f56f7ed6b719e90e82433a8441df97970457fc8e73cf77ccb22"
+    },
+    "zyscj-doc-zy-book-zlibrary.html": {
+      "source": "resource-grocery/zyscj/docs/zy/book/zlibrary.md",
+      "sha256": "42e408402f6210ee69df2829ecac7962bca5281a969563305b99f4734b9048d0"
+    },
+    "zyscj-doc-zy-guide-DNS.html": {
+      "source": "resource-grocery/zyscj/docs/zy/guide/DNS.md",
+      "sha256": "a1f87de2c4d6faaaffc4ccd43dc370e943c184db6df431b8d6a74a7db04d9bfc"
+    },
+    "zyscj-doc-zy-guide-index.html": {
+      "source": "resource-grocery/zyscj/docs/zy/guide/index.md",
+      "sha256": "a762fbe89f744346d39a7258a4afe51cf73f3b52e02bcc4a6aee43c21c3e7d6b"
+    },
+    "zyscj-doc-zy-guide-isoabroad.html": {
+      "source": "resource-grocery/zyscj/docs/zy/guide/isoabroad.md",
+      "sha256": "a26bb55c00521457351b1531f9e81104f1f24264119f8af1bf2be62f49e5e949"
+    },
+    "zyscj-doc-zy-guide-videoguide.html": {
+      "source": "resource-grocery/zyscj/docs/zy/guide/videoguide.md",
+      "sha256": "b1d1dccb2a4855389e8fa0de38399bb7705d550264d8242752dccdabf098e186"
+    },
+    "zyscj-doc-zy-index.html": {
+      "source": "resource-grocery/zyscj/docs/zy/index.md",
+      "sha256": "25dc7bef8b64431be349da8d9effb7f3216928657c1a9ad038a085a03140c8dc"
+    },
+    "zyscj-doc-zy-music-audiobook.html": {
+      "source": "resource-grocery/zyscj/docs/zy/music/audiobook.md",
+      "sha256": "790053ae6bcfb5c4445cab5083f10865dccc2bbb17eaba4862694fc22bfb9c30"
+    },
+    "zyscj-doc-zy-music-index.html": {
+      "source": "resource-grocery/zyscj/docs/zy/music/index.md",
+      "sha256": "13fbc7d403062b1a2966b338c26b7e529d6fc663192e565e1397dfe5a2091fd4"
+    },
+    "zyscj-doc-zy-music-musicsoftware.html": {
+      "source": "resource-grocery/zyscj/docs/zy/music/musicsoftware.md",
+      "sha256": "31406011ae5f22fd1cc8aba704540295b43a9ebf2e39fc3b956f217c947041a7"
+    },
+    "zyscj-doc-zy-music-musicwebsite.html": {
+      "source": "resource-grocery/zyscj/docs/zy/music/musicwebsite.md",
+      "sha256": "06516b7e364b002f35cdc1e434ef6b83c244e287353cad35df980c019595204a"
+    },
+    "zyscj-doc-zy-music-whitenoise.html": {
+      "source": "resource-grocery/zyscj/docs/zy/music/whitenoise.md",
+      "sha256": "179f2da1b32843c005790d28baa33bad1ee7fdc07c66f7d74cfb2eeb5673db3f"
+    },
+    "zyscj-doc-zy-office-CAD-standard.html": {
+      "source": "resource-grocery/zyscj/docs/zy/office/CAD-standard.md",
+      "sha256": "8df370abadf317d633397327c53f0e0115eb9e3172bf2b822666428ecf8803e8"
+    },
+    "zyscj-doc-zy-office-color.html": {
+      "source": "resource-grocery/zyscj/docs/zy/office/color.md",
+      "sha256": "9ae7ed9fcc7d35ba00f5042b81fde70f643b10f26cec76c5e2d761866bdfe6ff"
+    },
+    "zyscj-doc-zy-office-font.html": {
+      "source": "resource-grocery/zyscj/docs/zy/office/font.md",
+      "sha256": "895736b0b505a7423c98bddbb700c88cb908e6be450f1e11dc95d5a95b670807"
+    },
+    "zyscj-doc-zy-office-icon.html": {
+      "source": "resource-grocery/zyscj/docs/zy/office/icon.md",
+      "sha256": "b16c29aae98a3ac8825ab82cbccb056c7402759bf93deec5ab7a4be12d280581"
+    },
+    "zyscj-doc-zy-office-index.html": {
+      "source": "resource-grocery/zyscj/docs/zy/office/index.md",
+      "sha256": "70519fc3db3c32c4424519c82eee6830efc0772672c66e76cd06607ec15e097c"
+    },
+    "zyscj-doc-zy-office-picture.html": {
+      "source": "resource-grocery/zyscj/docs/zy/office/picture.md",
+      "sha256": "bd1520b0b88d0cd1c4f512b2632a7d393b606e8642a9f10e8f2ac7fb7e443c27"
+    },
+    "zyscj-doc-zy-office-png.html": {
+      "source": "resource-grocery/zyscj/docs/zy/office/png.md",
+      "sha256": "fbc4800b919892fd392d105b5b3fd2ebfdc1513ee91251cf19d18ce1287d9e9b"
+    },
+    "zyscj-doc-zy-office-ppt.html": {
+      "source": "resource-grocery/zyscj/docs/zy/office/ppt.md",
+      "sha256": "696076995aeda60c2771c0456f7cdc0e4e67578cd265986e4163a9506bfba901"
+    },
+    "zyscj-doc-zy-office-video-audio.html": {
+      "source": "resource-grocery/zyscj/docs/zy/office/video-audio.md",
+      "sha256": "a95aba0edd4f5620ace9d6ec4b3f929391c88ee07f5cb2320b2cebb95ab627c3"
+    },
+    "zyscj-doc-zy-office-wallpaper.html": {
+      "source": "resource-grocery/zyscj/docs/zy/office/wallpaper.md",
+      "sha256": "deb958477f185b5019a6122bae7ed685dfecab9aac068625906cd216583e7f3d"
+    },
+    "zyscj-doc-zy-search-btcilidl.html": {
+      "source": "resource-grocery/zyscj/docs/zy/search/btcilidl.md",
+      "sha256": "20fe1564f50e8de53cd881db12d6385b38f6993dd8df250ca9f9f0beae56348e"
+    },
+    "zyscj-doc-zy-search-btciliweb.html": {
+      "source": "resource-grocery/zyscj/docs/zy/search/btciliweb.md",
+      "sha256": "2c33b417b30f0f51192ead0606a2451f8da9ff4b95ec15627f9abdb5b74c2466"
+    },
+    "zyscj-doc-zy-search-diskresource.html": {
+      "source": "resource-grocery/zyscj/docs/zy/search/diskresource.md",
+      "sha256": "0c098cd7a6657d0a4fd3e89b97cd8a26f762de2ffe1d3b43ca9ed8173ce8ba4f"
+    },
+    "zyscj-doc-zy-search-girl.html": {
+      "source": "resource-grocery/zyscj/docs/zy/search/girl.md",
+      "sha256": "7dd3171445897d9afd6305a53f6966d7d80384f0333f72ecb4b93114d15ccb22"
+    },
+    "zyscj-doc-zy-search-index.html": {
+      "source": "resource-grocery/zyscj/docs/zy/search/index.md",
+      "sha256": "9cfaceaaaa6fa17a8cc7424868239a7a5010291b19264163eef9522c2e245669"
+    },
+    "zyscj-doc-zy-search-spnetdisk.html": {
+      "source": "resource-grocery/zyscj/docs/zy/search/spnetdisk.md",
+      "sha256": "b1927c478b64d80cfe56f195e9b9ccd9233c90ba1e134ce2d767eb6cae64ad6d"
+    },
+    "zyscj-doc-zy-search-tgchannel.html": {
+      "source": "resource-grocery/zyscj/docs/zy/search/tgchannel.md",
+      "sha256": "b79b15d1b0b87d9584d390447e3bb7323490dff3f180b532aaa966973b953d62"
+    },
+    "zyscj-doc-zy-soft-android.html": {
+      "source": "resource-grocery/zyscj/docs/zy/soft/android.md",
+      "sha256": "364d32b8287fb9f69aaffb993fde7c8fb968a9e78642d183f84220c2cb65fc37"
+    },
+    "zyscj-doc-zy-soft-blogforum.html": {
+      "source": "resource-grocery/zyscj/docs/zy/soft/blogforum.md",
+      "sha256": "09d6e0ec1649a69457a33061d535c59803dcdba146a5ab57a7cdca29b44b5bf4"
+    },
+    "zyscj-doc-zy-soft-browser.html": {
+      "source": "resource-grocery/zyscj/docs/zy/soft/browser.md",
+      "sha256": "bfda1750ba7e0ce94f6f3910fa27771fb10d7746be638419842da0052d1a4298"
+    },
+    "zyscj-doc-zy-soft-crackabroad.html": {
+      "source": "resource-grocery/zyscj/docs/zy/soft/crackabroad.md",
+      "sha256": "e92afa25bce01abe1a1eb201efe88c18a34044c467b1a742ff2e1eec5db075ac"
+    },
+    "zyscj-doc-zy-soft-crackgame.html": {
+      "source": "resource-grocery/zyscj/docs/zy/soft/crackgame.md",
+      "sha256": "0d5380c543dc9645f4924d848500e90e0b5ed18a47e66acd5562170747436e99"
+    },
+    "zyscj-doc-zy-soft-findsoft.html": {
+      "source": "resource-grocery/zyscj/docs/zy/soft/findsoft.md",
+      "sha256": "103bbdea5872db6cd75e9ec3e4caf89689828b731ab6577a2961144a1e8dfab3"
+    },
+    "zyscj-doc-zy-soft-index.html": {
+      "source": "resource-grocery/zyscj/docs/zy/soft/index.md",
+      "sha256": "27699ff3814be5141339f1d89e7a489f4bde0a49677bcc8d57524cdf9a98e154"
+    },
+    "zyscj-doc-zy-soft-iosmac.html": {
+      "source": "resource-grocery/zyscj/docs/zy/soft/iosmac.md",
+      "sha256": "d4a2b813a01a4cf4824413db328ea92ca36369d0d51bd76d315e6d44a0a2a762"
+    },
+    "zyscj-doc-zy-soft-lanzou.html": {
+      "source": "resource-grocery/zyscj/docs/zy/soft/lanzou.md",
+      "sha256": "c102ba10d72f91c0075aa219ed53180f07bcf168167829ef0df2d04631fd6048"
+    },
+    "zyscj-doc-zy-soft-onlinegame.html": {
+      "source": "resource-grocery/zyscj/docs/zy/soft/onlinegame.md",
+      "sha256": "0888c7ffac6cf71a1ca9421705ae10e64636bc8bf3092847f43c709d835cbe35"
+    },
+    "zyscj-doc-zy-soft-tgsoft.html": {
+      "source": "resource-grocery/zyscj/docs/zy/soft/tgsoft.md",
+      "sha256": "f3b0e10573d38e35b6bde6b4fe313a99c982257fdf23981441bd01643850dca4"
+    },
+    "zyscj-doc-zy-soft-winefficiency.html": {
+      "source": "resource-grocery/zyscj/docs/zy/soft/winefficiency.md",
+      "sha256": "1c26231487a81286fa2dbec1643bf6278fab87694cf796702f4821e901da9b2c"
+    },
+    "zyscj-doc-zy-soft-winsoft.html": {
+      "source": "resource-grocery/zyscj/docs/zy/soft/winsoft.md",
+      "sha256": "1d9858c7159deec79dde450aa78b37f3c8204de76407949e5afc903fa1b3e5f1"
+    },
+    "zyscj-doc-zy-soft-winsystem.html": {
+      "source": "resource-grocery/zyscj/docs/zy/soft/winsystem.md",
+      "sha256": "3f63eaa4959dbec1745e3433c88ee7e578331553f433d466c4f5a837b227a64e"
+    },
+    "zyscj-doc-zy-study-English.html": {
+      "source": "resource-grocery/zyscj/docs/zy/study/English.md",
+      "sha256": "ec030f3608deda17eaf3a8ae3bebc54ce7d75376ec5afd9f1965002440c77ea7"
+    },
+    "zyscj-doc-zy-study-certificate.html": {
+      "source": "resource-grocery/zyscj/docs/zy/study/certificate.md",
+      "sha256": "422b2872fe503d17b43a089035108d7884d6ab8f6ed29aaa7ebbd84c7ff08a7c"
+    },
+    "zyscj-doc-zy-study-chart.html": {
+      "source": "resource-grocery/zyscj/docs/zy/study/chart.md",
+      "sha256": "a5f6662cf76a29a046d42a0585b84ae82317ead80ff8fb75b71eedc4d5c4ccd8"
+    },
+    "zyscj-doc-zy-study-code.html": {
+      "source": "resource-grocery/zyscj/docs/zy/study/code.md",
+      "sha256": "2b9d01e032f31beca8333cdaa87db58173df4a3ddce10b17e8f249489d8d0f45"
+    },
+    "zyscj-doc-zy-study-index.html": {
+      "source": "resource-grocery/zyscj/docs/zy/study/index.md",
+      "sha256": "7452427cf2fa9363275203330fc832de5617829cf51eece9f10f7019d7b8b3be"
+    },
+    "zyscj-doc-zy-study-knowledge.html": {
+      "source": "resource-grocery/zyscj/docs/zy/study/knowledge.md",
+      "sha256": "c670d31775fbe2a4f13315f61f4b4d624f57ca4afedc2bada11ed9dc2bbba213"
+    },
+    "zyscj-doc-zy-study-mindmap.html": {
+      "source": "resource-grocery/zyscj/docs/zy/study/mindmap.md",
+      "sha256": "4d896426b16c69af1fb3dc70513ea924e3af40777ce4e834796f6c5be8fbc173"
+    },
+    "zyscj-doc-zy-study-mirror.html": {
+      "source": "resource-grocery/zyscj/docs/zy/study/mirror.md",
+      "sha256": "e3459b9794705c963e4ad3e190fcee5c551ee2a36f3a96ef1ef40752657ba650"
+    },
+    "zyscj-doc-zy-study-onlinecourse.html": {
+      "source": "resource-grocery/zyscj/docs/zy/study/onlinecourse.md",
+      "sha256": "26ff364f8f9f9e52f29601743f430125e8d686e19baa187a3ade477d39b9e49b"
+    },
+    "zyscj-doc-zy-study-paper.html": {
+      "source": "resource-grocery/zyscj/docs/zy/study/paper.md",
+      "sha256": "c8f782aa0dd0d2d0df8308b1b5fdc19f6adaef3bce20bfd2148e4d8f87e2c87e"
+    },
+    "zyscj-doc-zy-study-psychology.html": {
+      "source": "resource-grocery/zyscj/docs/zy/study/psychology.md",
+      "sha256": "18d6d4d534b4a6e47c7d1f572c4c46b9869c2c64ccc61e33bec7dafbf8615257"
+    },
+    "zyscj-doc-zy-study-textbook.html": {
+      "source": "resource-grocery/zyscj/docs/zy/study/textbook.md",
+      "sha256": "12e519ab12a0112358652890d7f2dc8c180d4ce349d0c62c3ef4a7ac9d624132"
+    },
+    "zyscj-doc-zy-study-wenku.html": {
+      "source": "resource-grocery/zyscj/docs/zy/study/wenku.md",
+      "sha256": "a5ddd5019fb797599177d7e9ebcd7100fefe5dac4e3230ac8e7950a9987dd123"
+    },
+    "zyscj-doc-zy-tool-actorline.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/actorline.md",
+      "sha256": "9492f25c5606d0ed29be32bfb19ee30e5346faae784ff9df08494188f6f30854"
+    },
+    "zyscj-doc-zy-tool-email.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/email.md",
+      "sha256": "2bfe4a8973823054876c5cb8ec3bbc9cb0f460d094acda18d8d6f06e80349249"
+    },
+    "zyscj-doc-zy-tool-fileconvert.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/fileconvert.md",
+      "sha256": "a9e83dd6d95aac3ccd259559d11e3f091e7d06b39297c52754269ef1cd3b8011"
+    },
+    "zyscj-doc-zy-tool-imagetool-PS.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/imagetool/PS.md",
+      "sha256": "2ff3d74c6e0bbaaeb171ff4114ddfb27c33939db7ae01075ac8d93e0a7bb2186"
+    },
+    "zyscj-doc-zy-tool-imagetool-avatar.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/imagetool/avatar.md",
+      "sha256": "47238c25a6da3d00d02cd63b3e93da17fbe47d64365eadea152a2ee467242e5a"
+    },
+    "zyscj-doc-zy-tool-imagetool-favicon.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/imagetool/favicon.md",
+      "sha256": "5078c9f92bee7675721c55987404f5f5f37c94aca911eb29e1b7f57aed63e4df"
+    },
+    "zyscj-doc-zy-tool-imagetool-gif.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/imagetool/gif.md",
+      "sha256": "9ab55504164220e8132810658c99bd7746e6c48f1ea6b98864aa32aed18cd5bd"
+    },
+    "zyscj-doc-zy-tool-imagetool-imagesearch.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/imagetool/imagesearch.md",
+      "sha256": "2977e670e1cb9a3980e1c330771e37a505c846bdfeb9934a9436141b2c6dadb9"
+    },
+    "zyscj-doc-zy-tool-imagetool-index.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/imagetool/index.md",
+      "sha256": "faddac0b3922adbd65b43d8a2807bc990148981b05e24c950b17fd1ace5bee9e"
+    },
+    "zyscj-doc-zy-tool-imagetool-piccompress.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/imagetool/piccompress.md",
+      "sha256": "865c247a3e808f9dc18931cc3ef8e211dd5208926c80b373209be1f6c56cc9b6"
+    },
+    "zyscj-doc-zy-tool-imagetool-picedit.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/imagetool/picedit.md",
+      "sha256": "03c6955dcb33f9c36d64d938216169ae04ce3cd231443c63cea4a218c26e7ef3"
+    },
+    "zyscj-doc-zy-tool-imagetool-picupload.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/imagetool/picupload.md",
+      "sha256": "bf050acf1e248cb54f9cadc8f99321d480e3b6bce2375a2d1f611764ef9d0035"
+    },
+    "zyscj-doc-zy-tool-imagetool-wordcloud.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/imagetool/wordcloud.md",
+      "sha256": "c2bc9638670b0da59032fb93c7097ddd9883c1b0ddaeefc9063ae28628b3e7ef"
+    },
+    "zyscj-doc-zy-tool-index.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/index.md",
+      "sha256": "3f6997c58aec90ea241ef4bbf65afd8a09b5e4291955a87f81576535289ce420"
+    },
+    "zyscj-doc-zy-tool-map.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/map.md",
+      "sha256": "cb41c4ea0b2f625dbdc93a34c1a479f948b9131fa7cf98a5bad6bf5625490400"
+    },
+    "zyscj-doc-zy-tool-ocr.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/ocr.md",
+      "sha256": "cda1e22aee0d034da68a0b6f22ac73904f1658befc3b5d546dd4102c043f8a4b"
+    },
+    "zyscj-doc-zy-tool-pdf.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/pdf.md",
+      "sha256": "04e41e7c033ceeaf69b831703c439fd0c3cc24aa3c7674aa4e09e7912b8cf284"
+    },
+    "zyscj-doc-zy-tool-sms.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/sms.md",
+      "sha256": "d8e82e1292a905054f5bc24383cf12db10aad575348c54993b82af08d7211fbf"
+    },
+    "zyscj-doc-zy-tool-tools.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/tools.md",
+      "sha256": "df337317708573bf3fab520caf9e376f45028c95e3dafa2aac9f3e6560cdaa0e"
+    },
+    "zyscj-doc-zy-tool-virus.html": {
+      "source": "resource-grocery/zyscj/docs/zy/tool/virus.md",
+      "sha256": "cebb52b06f149f817882961e63ee4b52a894481cc9e0e45a4dcbb21b879b7887"
+    },
+    "zyscj-doc-zy-video-HDvideo.html": {
+      "source": "resource-grocery/zyscj/docs/zy/video/HDvideo.md",
+      "sha256": "c94cd9d2dce83c8bea09914a2644433c02ec432f52f273fb3da13541cd098713"
+    },
+    "zyscj-doc-zy-video-anime.html": {
+      "source": "resource-grocery/zyscj/docs/zy/video/anime.md",
+      "sha256": "458346d6e1cc9afa34ff9ae6507478527d839bf1cbb8b72160fa6bd8d5e84172"
+    },
+    "zyscj-doc-zy-video-bilidownload.html": {
+      "source": "resource-grocery/zyscj/docs/zy/video/bilidownload.md",
+      "sha256": "a077e8353cc037039bfcace2cbe1c25be3f675277d9cc36eb051fed11e634c70"
+    },
+    "zyscj-doc-zy-video-documentary.html": {
+      "source": "resource-grocery/zyscj/docs/zy/video/documentary.md",
+      "sha256": "8569b96d2927a7babcc7b04fd09fbe507151f1607e794753fb669c48c6bd80ea"
+    },
+    "zyscj-doc-zy-video-index.html": {
+      "source": "resource-grocery/zyscj/docs/zy/video/index.md",
+      "sha256": "04f289ac640d8262113e2f0341f10b591c43d7a31b943cd9b8cbd9406eaaee87"
+    },
+    "zyscj-doc-zy-video-onlinevideo.html": {
+      "source": "resource-grocery/zyscj/docs/zy/video/onlinevideo.md",
+      "sha256": "0845c0329ed443bbf664017c12ae709a0c52dcd6edc3cdb50f79b299bce1f903"
+    },
+    "zyscj-doc-zy-video-subtitle.html": {
+      "source": "resource-grocery/zyscj/docs/zy/video/subtitle.md",
+      "sha256": "aad00627ebe013cf2f7fce3cc8116414d95315140c21bfa7727d155cdc88cbbe"
+    },
+    "zyscj-doc-zy-video-tv.html": {
+      "source": "resource-grocery/zyscj/docs/zy/video/tv.md",
+      "sha256": "3d452121baa6e649a8bfd61098d7386e0ab6117040b5e1c67aab7f64b53a4258"
+    },
+    "zyscj-doc-zy-video-videoparse.html": {
+      "source": "resource-grocery/zyscj/docs/zy/video/videoparse.md",
+      "sha256": "4506cffdf9cf14f04717e38cf96367b0aa82516381188ed306822b35399eeaac"
+    },
+    "zyscj-doc-zy-video-videosoft.html": {
+      "source": "resource-grocery/zyscj/docs/zy/video/videosoft.md",
+      "sha256": "21e1fddf8d5b8d6caa6df4cb428d8cdcd9dc261e16a1a03d0961fecf73e2186c"
+    },
+    "zyscj-links.html": {
+      "source": "resource-grocery/zyscj/LINKS.md",
+      "sha256": "9051bf0e20205fc76ecfa634b6e398a5973e49804f472421cf0e72b7862a4c77"
+    },
+    "zyscj.html": {
+      "source": "resource-grocery/zyscj/INDEX.md",
+      "sha256": "828427c424241dafabadcd2ad1b230a000c94e31ea05d435049355f6a86a181e"
+    }
+  }
+}

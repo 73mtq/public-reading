@@ -151,7 +151,7 @@
 | `tab-thursday/` | 五期精读正文，每期一份 Markdown |
 | `handbook/` | 学习手册五篇；`templates/` 是两份可复制填写的模板 |
 | `resource-grocery/zyscj/` | 资源站镜像：`INDEX.md` 需求速查、`LINKS.md` 外链总表、`docs/` 98 个页面、`scripts/` 抓取脚本 |
-| `scripts/` | `build_site.py` 生成站点、`refresh_links.py` 抓取分享者链接、`check_site.py` 校验站内链接与可达性 |
+| `scripts/` | `build_site.py` 生成站点、`refresh_links.py` 抓取分享者链接、`check_site.py` 校验站内链接、可达性与生成物是否落后于源文件 |
 | `links.json` | 五期分享者的主页与项目链接，由 `refresh_links.py` 生成 |
 | `docs/` | 构建产物，GitHub Pages 从这一目录发布 |
 
@@ -172,13 +172,13 @@
 本地重建：
 
 ```powershell
-python -m pip install markdown
+python -m pip install markdown==3.11.3
 python .\scripts\refresh_links.py
 python .\scripts\build_site.py
 python .\scripts\check_site.py
 ```
 
-`scripts/build_site.py` 读取 `tab-thursday/` 下的五份 Markdown、`handbook/` 下的七份 Markdown、`resource-grocery/zyscj/` 的 98 个页面与 `links.json`，生成 `docs/` 下的 HTML、CSS、JS、`404.html` 与 `.nojekyll`。`links.json` 由 `scripts/refresh_links.py` 从官方 Markdown 端点抓取并按人结构化（主页 / 项目链接），已随仓库提交，因此构建过程完全离线；官方发布新一期或链接有变动时才需要重跑。`scripts/check_site.py` 逐个检查站内链接与锚点，并从首页做一次可达性遍历，确认每个页面都能点进去。
+`scripts/build_site.py` 读取 `tab-thursday/` 下的五份 Markdown、`handbook/` 下的七份 Markdown、`resource-grocery/zyscj/` 的 98 个页面与 `links.json`，生成 `docs/` 下的 HTML、CSS、JS、`404.html` 与 `.nojekyll`。`links.json` 由 `scripts/refresh_links.py` 从官方 Markdown 端点抓取并按人结构化（主页 / 项目链接），已随仓库提交，因此构建过程完全离线；官方发布新一期或链接有变动时才需要重跑。`scripts/check_site.py` 逐个检查站内链接与锚点，从首页做一次可达性遍历，并按 `docs/build-manifest.json` 复核每个页面的源文件 SHA-256；源 Markdown 改过而站点没重建时直接失败。`.github/workflows/site.yml` 在推送时用固定版本重跑两个脚本，`docs/` 与构建结果不一致就让工作流失败。
 
 新增期数时改三处：在 `tab-thursday/` 新增精读 Markdown；在 `scripts/refresh_links.py` 的 `PAGES` 与 `EXPECTED` 各加一行；在 `scripts/build_site.py` 的 `ISSUES` 加一项。新增手册篇目时在 `scripts/build_site.py` 的 `GUIDES` 加一项，新增模板时在 `TEMPLATES` 加一项。随后重跑三个脚本并提交。
 
