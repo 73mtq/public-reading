@@ -48,19 +48,5 @@ jobs:
           if [ -n "$status" ]; then
             printf '%s\n' "$status"
             echo "::error::docs 与构建结果不一致: $(printf '%s' "$status" | tr '\n' '|')"
-            git diff --numstat docs | head -20 | awk '{print "::error::numstat "$0}'
-            python - <<'PY'
-          import json
-          import subprocess
-
-          old = json.loads(subprocess.run(["git", "show", "HEAD:docs/build-manifest.json"], capture_output=True, text=True, check=True).stdout)
-          new = json.loads(open("docs/build-manifest.json", encoding="utf-8").read())
-          o, n = old["pages"], new["pages"]
-          print("::error::only-old=%s only-new=%s" % (sorted(set(o) - set(n))[:3], sorted(set(n) - set(o))[:3]))
-          changed = [k for k in o if k in n and o[k] != n[k]]
-          print("::error::changed=%d" % len(changed))
-          for k in changed[:5]:
-              print("::error::%s old=%s new=%s" % (k, o[k], n[k]))
-          PY
             exit 1
           fi
