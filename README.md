@@ -1,5 +1,7 @@
 # 公开材料精读
 
+> 状态：持续更新 · 线上站点 https://73mtq.github.io/public-reading/
+
 把公开的活动分享、免费资源、方法材料与资源站索引，整理成可读、可查、可跳转的笔记。每条数字带来源等级与复核日期，推断与事实分开写。
 
 > **在线阅读**：[73mtq.github.io/public-reading](https://73mtq.github.io/public-reading/) — 静态站点，带目录筛选、章节锚点、全部外链跳转与移动端适配。
